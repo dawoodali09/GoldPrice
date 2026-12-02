@@ -15,7 +15,7 @@ public class GoldApiService : IGoldApiService
     private readonly HttpClient _httpClient;
     private readonly GoldPriceDbContext _dbContext;
     private readonly ILogger<GoldApiService> _logger;
-    private const string ApiKey = "YOUR_GOLDAPI_KEY";
+    private const string ApiKey = "__REPLACE_ME__";
     private const string BaseUrl = "https://www.goldapi.io/api";
 
     public GoldApiService(HttpClient httpClient, GoldPriceDbContext dbContext, ILogger<GoldApiService> logger)

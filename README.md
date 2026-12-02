@@ -61,7 +61,7 @@ A web application to track Gold and Silver prices in NZD (New Zealand Dollars) a
 ```json
 {
   "ConnectionStrings": {
-    "GoldPriceDb": "Server=YOUR_SERVER;Database=GoldPrice;User Id=YOUR_USER;Password=YOUR_PASSWORD;TrustServerCertificate=True"
+    "GoldPriceDb": "Server=YOUR_SERVER;Database=GoldPrice;User Id=YOUR_USER;Password=__REPLACE_ME__;TrustServerCertificate=True"
   }
 }
 ```
